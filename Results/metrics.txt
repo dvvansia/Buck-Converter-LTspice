@@ -1,0 +1,9 @@
+Vout final (avg 10-15 ms)       : 3.2840 V
+Vout ripple p-p (14-15 ms)      : 18.75 mV
+IL min / max (14-15 ms)         : 0.3648 A / 0.6297 A
+IL ripple p-p (14-15 ms)        : 0.2649 A
+Peak Vout during startup        : 5.4284 V at 0.215 ms
+Overshoot vs final              : 65.30 %
+Settling time (2% band)         : 1.382 ms
+IL min over 10-15 ms            : 0.3648 A
+Conduction mode                 : CCM (IL never reaches zero)

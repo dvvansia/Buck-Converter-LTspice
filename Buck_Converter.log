@@ -1,0 +1,27 @@
+LTspice 24.1.10 for Windows
+Circuit: J:\Electronics_Engineering\Buck_Converter\Buck_Converter.net
+Start Time: Wed Dec  9 00:16:03 2026
+solver = Normal
+Maximum thread count: 12
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration for .op point succeeded.
+Total elapsed time: 1.717 seconds.
+
+Files loaded:
+J:\Electronics_Engineering\Buck_Converter\Buck_Converter.net
+C:\Users\HP\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\Users\HP\AppData\Local\LTspice\lib\cmp\standard.mos
+
+vout_avg: AVG(V(vout))=3.28401021226 FROM 0.01 TO 0.015
+vout_pp: PP(V(vout))=0.0187532901764 FROM 0.014 TO 0.015
+il_avg: AVG(I(L1))=0.497547919431 FROM 0.01 TO 0.015
+il_pp: PP(I(L1))=0.264944583178 FROM 0.014 TO 0.015
+il_min: MIN(I(L1))=0.36475905776 FROM 0.014 TO 0.015
+il_max: MAX(I(L1))=0.629703640938 FROM 0.014 TO 0.015
+pin: AVG(-V(vin)*I(Vin))=1.76994806566 FROM 0.01 TO 0.015
+pout: AVG(V(vout)*I(Rload))=1.63405071107 FROM 0.01 TO 0.015
+eff: Pout/Pin=0.923219580718
+vsw_avg: AVG(V(sw))=3.2844949283 FROM 0.01 TO 0.015
+iout_avg: AVG(I(Rload))=0.49757730482 FROM 0.01 TO 0.015
