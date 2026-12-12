@@ -176,13 +176,8 @@ Transient analysis: `.tran 0 15m 0 100n` (0 to 15 ms, max step 100 ns). Steady-s
 Buck_Converter/
 ├── README.md                       This file
 ├── Buck_Converter.asc              LTspice schematic (current version, open this one)
-├── Buck_Converter.log              LTspice log with .meas results (latest run)
-├── Buck_Converter.raw              LTspice transient waveform data (latest run, ~16 MB)
-├── Buck_Converter.op.raw           LTspice operating-point data
-├── Buck_Converter.db               LTspice auxiliary database file
-├── Backup_2026-12-09/
-│   └── Buck_Converter_v1.asc       First version of the schematic (inductor rotated differently,
-│                                   .tran saved data only from 10 ms, no Iout_avg measurement)
+├── LICENSE                         MIT license
+├── .gitignore                      Keeps LTspice output out of the top folder
 └── Results/
     ├── Buck_Converter.net          Netlist exported by LTspice
     ├── Buck_Converter.log          LTspice log of the run used for the plots
@@ -194,7 +189,7 @@ Buck_Converter/
     └── steady_state_zoom.png       V(sw), IL and Vout, last 5 switching cycles
 ```
 
-The `.meas` results in the two log files are identical; the top-level files are from a re-run a few minutes after the `Results/` run.
+Running the schematic writes new `.raw`, `.log` and `.db` files next to `Buck_Converter.asc`; these are ignored by Git. The run used for the plots is kept in `Results/`.
 
 ## 10. How to open and run
 
@@ -228,3 +223,7 @@ The script reads `Results/Buck_Converter.raw` and rewrites `Results/metrics.txt`
 ---
 
 *Simulation-only design study. Not tested in hardware. A real 12 V converter needs a proper gate driver, feedback control, input protection and a careful PCB layout before it is powered up.*
+
+## License
+
+MIT, see [LICENSE](LICENSE).
