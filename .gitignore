@@ -1,0 +1,6 @@
+# LTspice output in the top folder (the analysed run is kept in Results/)
+/*.raw
+/*.log
+/*.db
+/*.net
+/*.plt
